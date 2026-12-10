@@ -1,0 +1,29 @@
+LandisData  Scenario
+
+Duration  85
+
+Species        ../Full_Landscape/AlaskaSpecies_031521.txt
+Ecoregions      ../Full_Landscape/ClimateRegions.txt
+EcoregionsMap   ../Full_Landscape/AK_ClimateMap_10_Regions.tif
+
+CellLength  200 << meters
+
+
+>> Succession Extension     Initialization File
+>> --------------------     -------------------
+"DGS Succession"	 ../Historic_NCAR/FULL_DGS_Succession_AKinput_080422.txt
+
+>> Disturbance Extensions   Initialization File
+>> ----------------------   -------------------
+   "SCRAPPLE"		    ../Full_Landscape/scrapple_083022.txt
+
+>>   DisturbancesRandomOrder  yes  << optional parameter; default = no
+
+
+>> Other Extensions         Initialization File
+>> ----------------         -------------------
+  "Output Biomass Reclass"	   ../Full_Landscape/output_BiomassReclass_2classes.txt
+  "Output Biomass"	    ../Full_Landscape/output-biomass.txt
+  "Output Biomass Community"	    ../Full_Landscape/output-biomass-community.txt
+
+>> RandomNumberSeed  2,946,699,776
