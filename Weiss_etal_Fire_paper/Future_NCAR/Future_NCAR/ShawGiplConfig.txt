@@ -1,0 +1,9 @@
+#General Shaw Gipl Config File
+
+ListThus				../Future_NCAR/SHAW/interiorAK_THUs-Burn-new2-adjSlope_allclimregs_diffgensoils.csv
+
+ShawGeneralInputs		../Future_NCAR/SHAW/general_input.txt
+ShawPlantTypes			../Future_NCAR/SHAW/interiorAK_plants.csv
+ShawSoilTypes			../Future_NCAR/SHAW/interiorAK_soils.csv
+
+GiplProperties			../Future_NCAR/GIPL/properties.txt

@@ -1,0 +1,9 @@
+#General Shaw Gipl Config File
+
+ListThus				../Future_GFDL/SHAW/interiorAK_THUs-Burn-new2-adjSlope_allclimregs_diffgensoils.csv
+
+ShawGeneralInputs		../Future_GFDL/SHAW/general_input.txt
+ShawPlantTypes			../Future_GFDL/SHAW/interiorAK_plants.csv
+ShawSoilTypes			../Future_GFDL/SHAW/interiorAK_soils.csv
+
+GiplProperties			../Future_GFDL/GIPL/properties.txt

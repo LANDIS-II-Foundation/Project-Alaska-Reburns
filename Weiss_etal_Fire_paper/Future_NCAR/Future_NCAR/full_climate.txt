@@ -1,0 +1,17 @@
+LandisData "Climate Config"				
+		
+ClimateTimeSeries			Daily_SequencedYears
+ClimateFile				../Full_Landscape/ncar_climate_formatted_AK_V4_future_dripfix1_precipaddedback_85yrs.csv
+ClimateFileFormat			Daily_Temp-K_Precip-mmDay
+
+SpinUpClimateTimeSeries			Daily_SequencedYears
+SpinUpClimateFile			../Full_Landscape/ncar_climate_formatted_AK_V4_future_dripfix1_precipaddedback_85yrs.csv
+SpinUpClimateFileFormat			Daily_Temp-K_Precip-mmDay
+
+UsingFireClimate			yes
+FineFuelMoistureCode			88
+DuffMoistureCode			59
+DroughtCode				136
+FirstDayFire				90  <<code to April 1
+LastDayFire 				320 << code to Nov 1
+AtmosphericPressure				100
